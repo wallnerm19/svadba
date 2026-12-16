@@ -107,7 +107,7 @@ export const wedding: WeddingConfig = {
       mapsUrl: 'https://www.google.com/maps/dir/?api=1&destination=48.27419,17.070555',
       description: 'Hneď po obrade nasleduje slávnostná večera a program.',
       childhood: {
-        caption: 'Tieto dve deti sa budú brať',
+        caption: 'Tieto dve deti sa budú brať!',
         image: {
           src: 'images/detstvo/spolu.webp',
           label: 'Veronika & Marek',

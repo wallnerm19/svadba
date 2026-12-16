@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="sk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Návrhy pozvánok</title>
+    <!-- Interná stránka – nikde nie je odkaz a vyhľadávače ju neindexujú. -->
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <style>
+      :root {
+        --bg: #f1f3ec;
+        --card: #fbf8f2;
+        --ink: #2f2a24;
+        --ink-soft: #5b5248;
+        --line: #dfe4d6;
+        --accent: #56654c;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+        line-height: 1.5;
+      }
+      main { max-width: 1100px; margin: 0 auto; padding: 48px 16px 80px; }
+      h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; font-size: clamp(2rem, 5vw, 3rem); margin: 0; }
+      .intro { color: var(--ink-soft); margin: 8px 0 40px; }
+      section { background: var(--card); border: 1px solid var(--line); padding: 24px; margin-bottom: 32px; }
+      h2 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; font-size: 1.6rem; margin: 0 0 16px; }
+      img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+      .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+      .actions a {
+        color: var(--accent);
+        border: 1px solid var(--accent);
+        padding: 8px 16px;
+        text-decoration: none;
+        font-size: 0.9rem;
+      }
+      .actions a:hover { background: var(--accent); color: var(--card); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Návrhy pozvánok</h1>
+      <p class="intro">Veronika &amp; Marek · 30. apríla 2027. Ľavá strana je predná, pravá zadná strana pozvánky.</p>
+
+      <section>
+        <h2>1. Klasická</h2>
+        <a href="1-klasicka-nahlad.png"><img src="1-klasicka-nahlad.png" alt="Klasická pozvánka – predná a zadná strana" width="2540" height="1740" loading="lazy" /></a>
+        <div class="actions">
+          <a href="1-klasicka.pdf">Otvoriť PDF na tlač</a>
+        </div>
+      </section>
+
+      <section>
+        <h2>2. Šalviová</h2>
+        <a href="2-salviova-nahlad.png"><img src="2-salviova-nahlad.png" alt="Šalviová pozvánka – predná a zadná strana" width="2540" height="1740" loading="lazy" /></a>
+        <div class="actions">
+          <a href="2-salviova.pdf">Otvoriť PDF na tlač</a>
+        </div>
+      </section>
+
+      <section>
+        <h2>3. Detská</h2>
+        <a href="3-detska-nahlad.png"><img src="3-detska-nahlad.png" alt="Detská pozvánka – predná a zadná strana" width="2540" height="1740" loading="lazy" /></a>
+        <div class="actions">
+          <a href="3-detska.pdf">Otvoriť PDF na tlač</a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

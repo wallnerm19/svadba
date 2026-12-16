@@ -212,7 +212,7 @@ export const wedding: WeddingConfig = {
         paragraphs: [
           'Najväčším darom pre nás je, že budete s nami.',
           'Ak by ste nás predsa len chceli niečím potešiť, domácnosť máme už zariadenú. Namiesto vecných darov nás poteší finančný príspevok, ktorý využijeme na spoločné zážitky.',
-          'Kvety nám, prosím, nenoste, po svadbe by nám aj tak iba zvädli.',
+          'Prosíme, kvety nám nenoste. Ich krása je síce čarovná, no po pár dňoch zvädne.',
         ],
       },
       {

@@ -32,7 +32,11 @@ export type IconName =
   | 'map'
   | 'coffee'
   | 'flower'
-  | 'photobooth';
+  | 'photobooth'
+  | 'couple'
+  | 'plate'
+  | 'bonnet'
+  | 'firstDance';
 
 export interface ImageAsset {
   /** Cesta k obrázku v priečinku /public, napr. "images/hero.jpg" (bez úvodnej lomky). */

@@ -28,6 +28,7 @@ import {
   type LucideProps,
 } from 'lucide-react';
 import type { IconName } from '../../types/wedding';
+import { Bonnet, BrideGroom, FirstDance, PlateBroom } from './customIcons';
 
 const icons: Record<IconName, LucideIcon> = {
   arrival: DoorOpen,
@@ -55,6 +56,10 @@ const icons: Record<IconName, LucideIcon> = {
   coffee: Coffee,
   flower: Flower2,
   photobooth: SmilePlus,
+  couple: BrideGroom,
+  plate: PlateBroom,
+  bonnet: Bonnet,
+  firstDance: FirstDance,
 };
 
 export function Icon({ name, ...props }: { name: IconName } & LucideProps) {

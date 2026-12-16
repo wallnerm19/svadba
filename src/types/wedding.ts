@@ -32,10 +32,10 @@ export type IconName =
   | 'map'
   | 'coffee'
   | 'flower'
-  | 'photobooth'
+  | 'handshake'
   | 'couple'
   | 'plate'
-  | 'bonnet'
+  | 'candle'
   | 'firstDance';
 
 export interface ImageAsset {
@@ -69,7 +69,7 @@ export interface Venue {
 }
 
 export interface ScheduleItem {
-  /** Čas vo formáte HH:MM, prípadne rozsah „HH:MM – HH:MM“. */
+  /** Čas vo formáte HH:MM. */
   time: string;
   title: string;
   description?: string;

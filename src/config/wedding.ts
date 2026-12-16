@@ -141,7 +141,7 @@ export const wedding: WeddingConfig = {
     items: [
       { time: '14:00', title: 'Príchod hostí', description: 'Privítanie a ubytovanie hostí.', icon: 'arrival' },
       { time: '15:00', title: 'Svadobný obrad', icon: 'couple' },
-      { time: '15:30', title: 'Gratulácie a fotografovanie', icon: 'camera' },
+      { time: '15:30', title: 'Gratulácie a fotografovanie', icon: 'handshake' },
       { time: '16:30', title: 'Rozbíjanie taniera', icon: 'plate' },
       {
         time: '17:00',
@@ -150,9 +150,9 @@ export const wedding: WeddingConfig = {
         icon: 'dinner',
       },
       { time: '19:00', title: 'Prvý tanec novomanželov', description: 'A následná zábava.', icon: 'firstDance' },
-      { time: '20:30 – 23:30', title: 'Fotokútik', icon: 'photobooth' },
+      { time: '20:30', title: 'Fotokútik', icon: 'camera' },
       { time: '22:00', title: 'Krájanie svadobnej torty', icon: 'cake' },
-      { time: '00:00', title: 'Čepčenie', icon: 'bonnet' },
+      { time: '00:00', title: 'Čepčenie', icon: 'candle' },
       { time: '00:30', title: 'Voľná zábava', icon: 'music' },
     ],
     note: 'Harmonogram je orientačný a prispôsobí sa podľa aktuálneho diania na svadbe.',

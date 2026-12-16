@@ -9,6 +9,7 @@ import {
   Flower2,
   Gem,
   Gift,
+  Handshake,
   Heart,
   HeartHandshake,
   House,
@@ -19,7 +20,6 @@ import {
   Phone,
   Plane,
   Shirt,
-  SmilePlus,
   Sparkles,
   SquareParking,
   UtensilsCrossed,
@@ -28,7 +28,7 @@ import {
   type LucideProps,
 } from 'lucide-react';
 import type { IconName } from '../../types/wedding';
-import { Bonnet, BrideGroom, FirstDance, PlateBroom } from './customIcons';
+import { BrideGroom, Candle, FirstDance, PlateBroom } from './customIcons';
 
 const icons: Record<IconName, LucideIcon> = {
   arrival: DoorOpen,
@@ -55,10 +55,10 @@ const icons: Record<IconName, LucideIcon> = {
   map: Map,
   coffee: Coffee,
   flower: Flower2,
-  photobooth: SmilePlus,
+  handshake: Handshake,
   couple: BrideGroom,
   plate: PlateBroom,
-  bonnet: Bonnet,
+  candle: Candle,
   firstDance: FirstDance,
 };
 

@@ -23,13 +23,13 @@ export const PlateBroom = createLucideIcon('plate-broom', [
   ['path', { d: 'M18 18l1.5.8-1.2 1.1z', key: 'shard-2' }],
 ]);
 
-/** Hlava nevesty v čepci so stuhami. */
-export const Bonnet = createLucideIcon('bonnet', [
-  ['circle', { cx: '12', cy: '14', r: '4', key: 'face' }],
-  ['path', { d: 'M6.5 15C6 8.5 8.8 5 12 5s6 3.5 5.5 10', key: 'cap' }],
-  ['path', { d: 'M8 10.5c1-1.2 2.3-.2 3 0 .8-.6 1.4-.6 2 0 .7-.2 2-1.2 3 0', key: 'lace' }],
-  ['path', { d: 'M6.5 15l-1.5 6M17.5 15l1.5 6', key: 'ribbons' }],
-  ['circle', { cx: '12', cy: '7.8', r: '.9', key: 'ornament' }],
+/** Horiaca sviečka na svietniku. */
+export const Candle = createLucideIcon('candle', [
+  ['path', { d: 'M12 2c1.5 1.8 2 3 2 4a2 2 0 0 1-4 0c0-1 .5-2.2 2-4z', key: 'flame' }],
+  ['path', { d: 'M12 8v2', key: 'wick' }],
+  ['rect', { x: '8.5', y: '10', width: '7', height: '9', rx: '1', key: 'body' }],
+  ['path', { d: 'M15.5 12.5h-2v2a1 1 0 0 1-2 0v-2', key: 'drip' }],
+  ['path', { d: 'M5.5 19h13l-1.5 2.5h-10z', key: 'holder' }],
 ]);
 
 /** Tancujúci pár so spojenými rukami a srdiečkom. */

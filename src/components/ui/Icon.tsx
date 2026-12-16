@@ -19,6 +19,7 @@ import {
   Phone,
   Plane,
   Shirt,
+  SmilePlus,
   Sparkles,
   SquareParking,
   UtensilsCrossed,
@@ -53,6 +54,7 @@ const icons: Record<IconName, LucideIcon> = {
   map: Map,
   coffee: Coffee,
   flower: Flower2,
+  photobooth: SmilePlus,
 };
 
 export function Icon({ name, ...props }: { name: IconName } & LucideProps) {

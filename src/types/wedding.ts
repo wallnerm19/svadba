@@ -31,7 +31,8 @@ export type IconName =
   | 'sparkles'
   | 'map'
   | 'coffee'
-  | 'flower';
+  | 'flower'
+  | 'photobooth';
 
 export interface ImageAsset {
   /** Cesta k obrázku v priečinku /public, napr. "images/hero.jpg" (bez úvodnej lomky). */
@@ -64,7 +65,7 @@ export interface Venue {
 }
 
 export interface ScheduleItem {
-  /** Čas vo formáte HH:MM. */
+  /** Čas vo formáte HH:MM, prípadne rozsah „HH:MM – HH:MM“. */
   time: string;
   title: string;
   description?: string;
@@ -207,6 +208,8 @@ export interface WeddingConfig {
 
   schedule: SectionHeading & {
     items: ScheduleItem[];
+    /** Poznámka pod harmonogramom (napr. že je orientačný). */
+    note?: string;
   };
 
   rsvp: SectionHeading & {

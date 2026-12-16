@@ -56,6 +56,12 @@ export function Schedule() {
             );
           })}
         </ol>
+
+        {schedule.note && (
+          <Reveal className="mx-auto mt-16 max-w-xl text-center text-sm text-ink-soft italic sm:text-base">
+            <p>{schedule.note}</p>
+          </Reveal>
+        )}
       </div>
     </section>
   );
